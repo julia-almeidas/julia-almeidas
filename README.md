@@ -4,7 +4,7 @@ AI Engineer Intern na área de **Client Engineering** da IBM (programa *Future C
 
 Gosto de transformar dados em soluções: desde a modelagem de um banco até a construção de agentes de IA que resolvem um problema real de negócio.
 
-## 🔭 O que eu faço hoje
+## O que eu faço hoje
 
 - Desenvolvo **POCs e MVPs de IA Generativa** para clientes e parceiros da IBM Technology
 - Construo **agentes de IA** com watsonx Orchestrate (ADK) e Python
@@ -13,7 +13,7 @@ Gosto de transformar dados em soluções: desde a modelagem de um banco até a c
 - Integro bancos relacionais, não relacionais e vetoriais (DB2, MySQL, PostgreSQL, MongoDB, Cloudant, Milvus) em soluções de busca semântica
 - Faço deploy de soluções em containers (Docker, Kubernetes, OpenShift, IBM Code Engine)
 
-## 🛠️ Stack
+## Stack
 
 **Linguagens**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -49,14 +49,14 @@ Gosto de transformar dados em soluções: desde a modelagem de um banco até a c
 | [**calc_agent**](https://github.com/julia-almeidas/calc_agent) | Agente de IA construído com watsonx Orchestrate ADK para realizar operações matemáticas via linguagem natural |
 | [**locadora_db2**](https://github.com/julia-almeidas/locadora_db2) | Sistema de locadora de veículos com modelagem relacional em DB2, API em FastAPI e agente de IA para consultas em linguagem natural |
 
-## 🚀 Próximos projetos
+## Próximos projetos
 
 - [ ] Análise exploratória de dados (EDA) com storytelling em um dataset público
 - [ ] Projeto de Machine Learning end-to-end (classificação/regressão) com scikit-learn
 - [ ] Chatbot RAG com LangChain/embeddings + vector database
 - [ ] Pipeline de dados com testes automatizados e CI/CD (GitHub Actions)
 
-## 🎓 Certificações
+## Certificações
 
 - watsonx.ai — IBM
 - watsonx.data — IBM
